@@ -19,6 +19,7 @@ app.register_blueprint(modules.secmis.app)
 app.register_blueprint(modules.xss.app)
 app.register_blueprint(modules.paramtamp.app)
 app.register_blueprint(modules.pathtraversal.app)
+app.register_blueprint(modules.ssrf.app)
 		
 if __name__ == "__main__":
 		app.run()
